@@ -1,0 +1,36 @@
+C:\Users\osama\source\repos\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok-Otomasyonu.csproj.AssemblyReference.cache
+C:\Users\osama\source\repos\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok-Otomasyonu.csproj.SuggestedBindingRedirects.cache
+C:\Users\osama\source\repos\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok_Otomasyonu.frmMüşteriEkle.resources
+C:\Users\osama\source\repos\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok_Otomasyonu.frmSatis.resources
+C:\Users\osama\source\repos\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok_Otomasyonu.Properties.Resources.resources
+C:\Users\osama\source\repos\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok-Otomasyonu.csproj.GenerateResource.cache
+C:\Users\osama\source\repos\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok-Otomasyonu.csproj.CoreCompileInputs.cache
+C:\Users\osama\source\repos\Stok-Otomasyonu\Stok-Otomasyonu\bin\Debug\Stok-Otomasyonu.exe.config
+C:\Users\osama\source\repos\Stok-Otomasyonu\Stok-Otomasyonu\bin\Debug\Stok-Otomasyonu.exe
+C:\Users\osama\source\repos\Stok-Otomasyonu\Stok-Otomasyonu\bin\Debug\Stok-Otomasyonu.pdb
+C:\Users\osama\source\repos\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok-Otomasyonu.exe
+C:\Users\osama\source\repos\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok-Otomasyonu.pdb
+C:\Users\osama\source\repos\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok_Otomasyonu.frmMüşteriListele.resources
+C:\Users\osama\source\repos\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok_Otomasyonu.frmKategori.resources
+C:\Users\osama\source\repos\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok_Otomasyonu.frmMarka.resources
+C:\Users\osama\source\repos\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok_Otomasyonu.frmÜrünEkle.resources
+C:\Users\osama\source\repos\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok_Otomasyonu.frmÜrünListele.resources
+C:\Users\osama\source\repos\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok_Otomasyonu.frmSatışListele.resources
+D:\Bilgisayar_Mühendisliği\Projescts for University\2.sınıf\Stok-Otomasyonu\Stok-Otomasyonu\bin\Debug\Stok-Otomasyonu.exe.config
+D:\Bilgisayar_Mühendisliği\Projescts for University\2.sınıf\Stok-Otomasyonu\Stok-Otomasyonu\bin\Debug\Stok-Otomasyonu.exe
+D:\Bilgisayar_Mühendisliği\Projescts for University\2.sınıf\Stok-Otomasyonu\Stok-Otomasyonu\bin\Debug\Stok-Otomasyonu.pdb
+D:\Bilgisayar_Mühendisliği\Projescts for University\2.sınıf\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok-Otomasyonu.csproj.AssemblyReference.cache
+D:\Bilgisayar_Mühendisliği\Projescts for University\2.sınıf\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok-Otomasyonu.exe.config
+D:\Bilgisayar_Mühendisliği\Projescts for University\2.sınıf\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok_Otomasyonu.frmKategori.resources
+D:\Bilgisayar_Mühendisliği\Projescts for University\2.sınıf\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok_Otomasyonu.frmMarka.resources
+D:\Bilgisayar_Mühendisliği\Projescts for University\2.sınıf\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok_Otomasyonu.frmMüşteriEkle.resources
+D:\Bilgisayar_Mühendisliği\Projescts for University\2.sınıf\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok_Otomasyonu.frmMüşteriListele.resources
+D:\Bilgisayar_Mühendisliği\Projescts for University\2.sınıf\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok_Otomasyonu.frmSatis.resources
+D:\Bilgisayar_Mühendisliği\Projescts for University\2.sınıf\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok_Otomasyonu.frmSatışListele.resources
+D:\Bilgisayar_Mühendisliği\Projescts for University\2.sınıf\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok_Otomasyonu.frmÜrünEkle.resources
+D:\Bilgisayar_Mühendisliği\Projescts for University\2.sınıf\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok_Otomasyonu.frmÜrünListele.resources
+D:\Bilgisayar_Mühendisliği\Projescts for University\2.sınıf\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok_Otomasyonu.Properties.Resources.resources
+D:\Bilgisayar_Mühendisliği\Projescts for University\2.sınıf\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok-Otomasyonu.csproj.GenerateResource.cache
+D:\Bilgisayar_Mühendisliği\Projescts for University\2.sınıf\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok-Otomasyonu.csproj.CoreCompileInputs.cache
+D:\Bilgisayar_Mühendisliği\Projescts for University\2.sınıf\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok-Otomasyonu.exe
+D:\Bilgisayar_Mühendisliği\Projescts for University\2.sınıf\Stok-Otomasyonu\Stok-Otomasyonu\obj\Debug\Stok-Otomasyonu.pdb
